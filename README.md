@@ -1,0 +1,1 @@
+This is a game where music and russian rullette mix up together 
